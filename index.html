@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explain Anything Uploader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f4ef;
+      --fg: #1c1917;
+      --muted: #57534e;
+      --link: #1d4ed8;
+      --card: #ffffff;
+      --border: #e7e5e4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1917;
+        --fg: #f5f5f4;
+        --muted: #a8a29e;
+        --link: #93c5fd;
+        --card: #292524;
+        --border: #44403c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 1.75rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      margin: 0 0 1rem;
+    }
+    p { margin: 0 0 1rem; color: var(--fg); }
+    .muted { color: var(--muted); }
+    nav { margin-top: 1.5rem; }
+    a { color: var(--link); }
+    ul { margin: 0; padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>Explain Anything Uploader</h1>
+      <p>
+        Explain Anything Uploader is a private tool used only by the owner of
+        the Explain Anything YouTube channel
+        <a href="https://www.youtube.com/@ExplainAnyHQ">@ExplainAnyHQ</a>
+        to upload, schedule and edit its own videos and read its analytics via
+        the YouTube Data and Analytics APIs.
+      </p>
+      <p class="muted">
+        This app is not offered to the public. It is used solely to manage the
+        owner’s own channel.
+      </p>
+      <nav>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="https://www.youtube.com/@ExplainAnyHQ">Explain Anything on YouTube</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+</body>
+</html>
